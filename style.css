@@ -46,7 +46,7 @@ body {
             rgba(5, 0, 10, 0.55),
             rgba(5, 0, 10, 0.95)
         ),
-        url("js/images/floatingcity.jpeg") center 42% / cover no-repeat;
+        url("floatingcity.jpeg") center 42% / cover no-repeat;
     border-bottom: 2px solid var(--primary);
 }
 
