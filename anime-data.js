@@ -56,7 +56,6 @@ window.animeScenes = [
   {
     "title": "Party at the Club",
     "image": "anime-6.jpg",
-    "hideCharacterNames": true,
     "characters": [
       { "name": "Jinbe", "series": "One Piece", "animeId": 21, "x": 17, "y": 3 },
       { "name": "Killer Bee", "series": "Naruto", "animeId": 20, "x": 31, "y": 10 },
